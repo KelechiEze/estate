@@ -548,7 +548,7 @@ const PropertyShowcase = () => {
       price: "$1.13M",
       yieldVal: "6.13% - 8.43%",
       yieldType: "Company housing",
-      image: "https://images.unsplash.com/photo-1600607687933-3d0779836932?q=80&w=1200"
+      image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200"
     },
 
     {
