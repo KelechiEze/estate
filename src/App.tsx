@@ -120,7 +120,7 @@ const Marquee = () => {
     ];
     
     return (
-        <div className="bg-black text-white py-4 overflow-hidden border-y border-white/10 relative z-30">
+        <div className="bg-black text-white py-4 overflow-hidden border-y border-white/10 relative z-30 mt-20 md:mt-32">
             <motion.div 
                 animate={{ x: [0, -2000] }}
                 transition={{ 
@@ -333,25 +333,24 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative min-h-[90vh] md:h-screen flex flex-col md:flex-row gap-12 px-10 md:px-20 pt-32 pb-40 max-w-[1500px] mx-auto overflow-hidden">
+    <section className="relative min-h-[90vh] md:h-screen flex flex-col md:flex-row gap-12 px-10 md:px-20 pt-20 md:pt-28 pb-40 max-w-[1500px] mx-auto overflow-hidden">
       {/* Left Content: Hero Text */}
-      <div className="w-full md:w-1/2 flex flex-col justify-center gap-10">
+      <div className="w-full md:w-1/2 flex flex-col justify-center gap-8 mt-10 md:mt-16">
         <motion.div
            initial={{ opacity: 0, y: 20 }}
            animate={{ opacity: 1, y: 0 }}
            transition={{ delay: 0.5, duration: 0.8 }}
-           className="px-4 py-1.5 rounded-full border border-black/10 w-fit text-[10px] uppercase tracking-[0.25em] font-bold bg-white/50 inline-flex items-center gap-2"
+           className="px-3 py-1 rounded-full border border-black/10 w-fit text-[8px] uppercase tracking-[0.25em] font-bold bg-white/50 inline-flex items-center gap-2"
         >
-          <span className="w-1.5 h-1.5 bg-accent rounded-full" />
+          <span className="w-1 h-1 bg-accent rounded-full" />
           Elite Real Estate Network
         </motion.div>
-
 
         <motion.h1 
           initial={{ opacity: 0, y: 80 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 1.4, ease: [0.19, 1, 0.22, 1] }}
-          className="text-5xl md:text-[88px] leading-[0.92] font-medium tracking-[-0.05em] text-luxury-text-primary font-display"
+          className="text-4xl md:text-[64px] leading-[0.95] font-medium tracking-[-0.05em] text-luxury-text-primary font-display"
         >
           Elevate your <br/>
           portfolio with <br/>
@@ -362,7 +361,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 1.2 }}
-          className="max-w-[420px] text-luxury-text-secondary text-xl leading-relaxed font-sans"
+          className="max-w-[420px] text-luxury-text-secondary text-base md:text-lg leading-relaxed font-sans"
         >
           Defining stability and performance through premium global assets and architectural excellence.
         </motion.p>
@@ -371,13 +370,13 @@ const Hero = () => {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1, duration: 1.2 }}
-          className="flex flex-wrap gap-5"
+          className="flex flex-wrap gap-4"
         >
-          <button className="bg-black text-white px-10 py-5 rounded-full font-bold text-base shadow-xl hover:scale-105 transition-transform group flex items-center gap-2">
+          <button className="bg-black text-white px-8 py-4 rounded-full font-bold text-sm shadow-xl hover:scale-105 transition-transform group flex items-center gap-2">
             Explore Solutions
-            <ArrowUpRight className="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+            <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </button>
-          <button className="bg-white border border-black/10 text-black px-10 py-5 rounded-full font-bold text-base hover:bg-black/5 transition-all">
+          <button className="bg-white border border-black/10 text-black px-8 py-4 rounded-full font-bold text-sm hover:bg-black/5 transition-all">
             View Portfolio
           </button>
         </motion.div>
@@ -388,9 +387,9 @@ const Hero = () => {
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.8, duration: 1.5, ease: [0.19, 1, 0.22, 1] }}
-        className="w-full md:w-1/2 relative min-h-[500px]"
+        className="w-full md:w-1/2 relative min-h-[500px] mt-10 md:mt-16"
       >
-        <div className="w-full h-full rounded-[40px] overflow-hidden relative group shadow-2xl">
+        <div className="w-full h-full rounded-[32px] overflow-hidden relative group shadow-2xl">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentIndex}
@@ -418,25 +417,25 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 2, duration: 1 }}
-            className="absolute bottom-8 left-8 right-8 bg-white/80 backdrop-blur-md p-6 rounded-[32px] border border-white/50 flex justify-between items-center shadow-xl z-10"
+            className="absolute bottom-6 left-6 right-6 bg-white/80 backdrop-blur-md p-5 rounded-[24px] border border-white/50 flex justify-between items-center shadow-xl z-10"
           >
             <div>
-              <p className="text-[10px] uppercase tracking-[0.2em] text-luxury-text-muted mb-1 font-bold">Latest Acquisition</p>
-              <h3 className="text-xl font-medium font-display leading-tight">The Obsidian Villa, Malibu</h3>
+              <p className="text-[8px] uppercase tracking-[0.2em] text-luxury-text-muted mb-1 font-bold">Latest Acquisition</p>
+              <h3 className="text-base md:text-lg font-medium font-display leading-tight">The Obsidian Villa, Malibu</h3>
             </div>
-            <div className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
-              <ArrowUpRight className="w-5 h-5" />
+            <div className="bg-black text-white w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+              <ArrowUpRight className="w-4 h-4" />
             </div>
           </motion.div>
 
           {/* Carousel Indicators */}
-          <div className="absolute bottom-10 right-10 hidden md:flex gap-2 z-20 pr-4">
+          <div className="absolute bottom-6 right-6 hidden md:flex gap-2 z-20 pr-4">
             {images.map((_, i) => (
               <div 
                 key={i} 
                 className={cn(
                   "h-1 rounded-full transition-all duration-700",
-                  currentIndex === i ? "w-8 bg-accent" : "w-2 bg-white/40"
+                  currentIndex === i ? "w-6 bg-accent" : "w-1.5 bg-white/40"
                 )} 
               />
             ))}
@@ -1185,5 +1184,3 @@ export default function App() {
     </AnimatePresence>
   );
 }
-
-
